@@ -34,6 +34,9 @@ button:focus-visible,a:focus-visible{outline:3px solid #e0a03a;outline-offset:2p
 .rest{background:var(--card);border-radius:8px;padding:22px 20px;margin-top:32px}
 .rest ul{padding-left:1.3em;margin:12px 0}
 .line{background:var(--line);color:#06281a;font-weight:700;font-size:18px;margin-top:18px}
+.step{font-weight:700;margin:24px 0 8px}
+.rest .btn{margin-top:0}
+.send{background:#fff;color:#06281a;border:2px solid var(--line);font-weight:700;font-size:18px}
 .code{font-weight:700;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -76,9 +79,12 @@ button:focus-visible,a:focus-visible{outline:3px solid #e0a03a;outline-offset:2p
       <li>この型の詳しい説明</li>
       <li>次の一歩（3つ）</li>
     </ul>
-    <p>ボタンを押すとLINEが開き、<span class="code" data-code></span>と入力されています。そのまま送信してください。</p>
-    <a class="btn line" id="line">LINEで続きを受け取る</a>
-    <p class="sub">文字が入っていないときは、<a href="https://lin.ee/n41jRHD">友だち追加</a>をして、トークに<span class="code" data-code></span>と送ってください。</p>
+    <p class="step">1. 友だちになる</p>
+    <a class="btn line" href="https://lin.ee/n41jRHD">LINEで友だち追加</a>
+    <p class="step">2. 記号を送る</p>
+    <a class="btn send" id="line"><span data-code></span>を送る</a>
+    <p class="sub">2のボタンを押すとLINEが開き、<span class="code" data-code></span>と入力されています。そのまま送信すると、続きが届きます。文字が入っていないときは、トークに<span class="code" data-code></span>と送ってください。</p>
+    <p class="sub">すでに友だちの方は、2だけで届きます。</p>
   </div>
   <button class="back" id="again">もう一度診断する</button>
 </section>
